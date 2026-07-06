@@ -1,4 +1,6 @@
+..venv/
 .env
-.venv/
 __pycache__/
 *.pyc
+chroma_db/
+documentsloaders/deeplearning.pdf
